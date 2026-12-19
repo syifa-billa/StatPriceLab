@@ -8,7 +8,7 @@ StatPriceLab provides ten functions for exploring daily food price data, such as
 
 ```r
 # install.packages("remotes")
-remotes::install_github("USERNAME/StatPriceLab")
+remotes::install_github("syifa-billa/StatPriceLab")
 ```
 
 ## Data format
