@@ -13,10 +13,13 @@ remotes::install_github("syifa-billa/StatPriceLab")
 
 ## Data format
 
-Each function accepts a data frame whose first column contains dates and whose other columns contain commodity prices.
+Each function accepts a data frame whose first column contains dates and whose other columns contain commodity prices. The data used in the article (PIHPS East Java, 1 January 2020 to 31 August 2026) are in `JAWA_TIMUR_FINAL.xlsx`.
 
 ```r
 library(StatPriceLab)
+library(readxl)
+
+data <- read_excel("JAWA_TIMUR_FINAL.xlsx", sheet = 1)
 hasil_gap <- pangan_gap(data)
 ```
 
