@@ -1,0 +1,16 @@
+Package: StatPriceLab
+Type: Package
+Title: Tools for Food Price Analysis
+Version: 0.1.1
+Authors@R: c(person("Syifa'", "Salsabilla", role = c("aut", "cre"),
+                    email = "djbsyifa@gmail.com", comment = c(ORCID = "0009-0006-0021-5193")),
+             person("Fadhlul", "Mubarak", role = c("aut"),
+                    email = "mubarakfadhlul@gmail.com", comment = c(ORCID = "0000-0001-7394-3817")))
+Description: Provides tools for analyzing food prices, including missing
+    data gaps, price changes, volatility, anomalies, momentum, price indices,
+    directional synchronization, price ranges, gap duration, and data coverage.
+License: GPL-3
+Encoding: UTF-8
+LazyData: false
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
